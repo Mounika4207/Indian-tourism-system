@@ -1,4 +1,4 @@
-# 🇮🇳 Indian Tourism Project
+#  Indian Tourism Project
 
 ## 📌 Description
 This project is a web application that showcases popular tourist places in India.
